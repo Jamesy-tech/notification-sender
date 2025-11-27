@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html>
+<head>
+
+</head>
+
+<body>
+
+    <input id="text" placeholder="Notification text...">
+
+    <button onclick="sendNotification(document.getElementById('text').value)">Send notification</button>
+
+<script>
+
+    function sendNotification(text) {
+    new Notification("Custom Alert", {
+  body: text,
+});
+    }
+
+</script>
+
+</body>
+</html>
